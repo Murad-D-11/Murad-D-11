@@ -40,11 +40,8 @@ I build physics engines, games, web apps, Minecraft mods and more! Away from the
 
 ## `// github stats`
 
-<!-- A table gives the card a square frame -->
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://streak-stats.demolab.com/?user=Murad-D-11&theme=tokyonight&hide_border=true&border_radius=0" width="495" alt="Contribution streak"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Murad-D-11&theme=tokyonight&hide_border=false&border=70a5fd&border_radius=12" width="495" alt="Contribution streak">
+</p>
 
 <p align="center"><samp>return 0;</samp></p>
