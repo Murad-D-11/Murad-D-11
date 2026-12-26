@@ -38,4 +38,16 @@ I build physics engines, games, web apps, Minecraft mods and more! Away from the
 <img src="https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
 </p>
 
+## `// github stats`
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Murad-D-11&theme=onedark&hide_border=true&border_radius=0" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Murad-D-11&theme=github_dark" alt="GitHub statistics">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Murad-D-11&theme=github_dark" alt="Repositories per language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Murad-D-11&theme=github_dark" alt="Commits per language">
+</p>
+
 <p align="center"><samp>return 0;</samp></p>
