@@ -40,15 +40,10 @@ I build physics engines, games, web apps, Minecraft mods and more! Away from the
 
 ## `// github stats`
 
-<!-- A table gives the cards a square frame -->
+<!-- A table gives the card a square frame -->
 <table align="center">
   <tr>
-    <td align="center"><img src="https://streak-stats.demolab.com/?user=Murad-D-11&theme=tokyonight&hide_border=true&border_radius=0" width="390" alt="Contribution streak"></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Murad-D-11&theme=tokyonight" width="390" alt="GitHub statistics"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Murad-D-11&theme=tokyonight" width="390" alt="Repositories per language"></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Murad-D-11&theme=tokyonight" width="390" alt="Commits per language"></td>
+    <td align="center"><img src="https://streak-stats.demolab.com/?user=Murad-D-11&theme=tokyonight&hide_border=true&border_radius=0" width="495" alt="Contribution streak"></td>
   </tr>
 </table>
 
