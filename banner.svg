@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" role="img" aria-label="cout &lt;&lt; Murad Dashdamirov &lt;&lt; endl;">
+  <style>
+    .code { font: 22px 'JetBrains Mono', Consolas, Menlo, monospace; fill: #abb2bf; }
+    .name { font: 54px Georgia, 'Times New Roman', serif; fill: #eeeeee; }
+    .chalk { font: 24px 'Comic Sans MS', 'Chalkboard SE', cursive; fill: #f4f2e9; }
+    .line { fill: none; stroke: #f4f2e9; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect width="860" height="240" fill="#282c34"/>
+  <rect width="860" height="42" fill="#1b1f27"/>
+  <rect x="0" y="0" width="160" height="42" fill="#282c34"/>
+  <rect x="0" y="0" width="160" height="3" fill="#FFD369"/>
+  <text x="24" y="28" class="code" style="font-size:15px">about_me.cpp</text>
+  <text x="40" y="94" class="code"><tspan fill="#c678dd">std</tspan>::cout &lt;&lt;</text>
+  <text x="40" y="154" class="name">Murad Dashdamirov<tspan class="cursor" style="fill:#FFD369" dx="6">|</tspan></text>
+  <text x="40" y="202" class="code">&lt;&lt; <tspan fill="#98c379">"Software Engineering @ Waterloo"</tspan>;</text>
+  <g transform="translate(668 66) rotate(-4)">
+    <path class="line" d="M22 40C16 30 17 20 21 13C24 6 34 5 36 12L46 15L35 18C30 19 27 24 29 30C31 34 36 34 42 33C55 31 64 36 75 30C72 38 70 40 68 42C62 54 44 55 33 51C27 49 24 45 22 40M28 12l1 1M42 40q10 7 20 0M40 54l-2 7l-6 1M52 54l2 7l6 0"/>
+    <text x="4" y="100" class="chalk">honk, hi!</text>
+  </g>
+</svg>
