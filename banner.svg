@@ -1,24 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" role="img" aria-label="A C++ program that prints Murad Dashdamirov, Software Engineering at Waterloo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" role="img" aria-label="Murad Dashdamirov, Software Engineering at the University of Waterloo">
   <style>
-    .code { font: 22px 'JetBrains Mono', Consolas, Menlo, monospace; fill: #abb2bf; }
-    .chalk { font: 24px 'Comic Sans MS', 'Chalkboard SE', cursive; fill: #f4f2e9; }
-    .line { fill: none; stroke: #f4f2e9; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-    .cursor { animation: blink 1s step-end infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
+    text { text-anchor: middle; }
+    .name { font: 62px 'Instrument Serif', Georgia, 'Times New Roman', serif; fill: #f4f2e9; }
+    .sub { font: 22px 'Comic Sans MS', 'Chalkboard SE', cursive; fill: #abb2bf; }
+    .tag { font: 17px 'Comic Sans MS', 'Chalkboard SE', cursive; fill: #f4f2e9; }
+    .chalk { fill: none; stroke: #f4f2e9; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
   </style>
-  <rect width="860" height="260" fill="#282c34"/>
-  <rect width="860" height="42" fill="#1b1f27"/>
-  <rect x="0" y="0" width="160" height="42" fill="#282c34"/>
-  <rect x="0" y="0" width="160" height="3" fill="#FFD369"/>
-  <text x="24" y="28" class="code" style="font-size:15px">about_me.cpp</text>
-  <text x="40" y="80" class="code"><tspan fill="#c678dd">#include</tspan> <tspan fill="#98c379">&lt;iostream&gt;</tspan></text>
-  <text x="40" y="114" class="code"><tspan fill="#c678dd">int</tspan> <tspan fill="#61afef">main</tspan>() {</text>
-  <text x="88" y="146" class="code">std::cout &lt;&lt; <tspan fill="#FFD369" style="font-weight:700">"Murad Dashdamirov"</tspan> &lt;&lt; <tspan fill="#98c379">'\n'</tspan></text>
-  <text x="207" y="176" class="code">&lt;&lt; <tspan fill="#98c379">"Software Engineering @ Waterloo"</tspan> &lt;&lt; std::endl;</text>
-  <text x="88" y="208" class="code"><tspan fill="#c678dd">return</tspan> <tspan fill="#d19a66">0</tspan>;</text>
-  <text x="40" y="238" class="code">}<tspan class="cursor" style="fill:#FFD369" dx="6">|</tspan></text>
-  <g transform="translate(676 52) rotate(-4) scale(0.8)">
-    <path class="line" d="M22 40C16 30 17 20 21 13C24 6 34 5 36 12L46 15L35 18C30 19 27 24 29 30C31 34 36 34 42 33C55 31 64 36 75 30C72 38 70 40 68 42C62 54 44 55 33 51C27 49 24 45 22 40M28 12l1 1M42 40q10 7 20 0M40 54l-2 7l-6 1M52 54l2 7l6 0"/>
-    <text x="4" y="100" class="chalk">honk, hi!</text>
+  <rect width="860" height="260" rx="14" fill="#1b1f27"/>
+  <g transform="translate(0 22)">
+  <text x="430" y="104" class="name">Murad Dashdamirov</text>
+  <path class="chalk" style="stroke:#FFD369;stroke-width:5" d="M232 124q96 -10 200 -3t196 -6"/>
+  <text x="430" y="162" class="sub">Software Engineering @ Waterloo</text>
   </g>
+
+  <!-- physics: a tumbling cube -->
+  <g transform="translate(60 40) rotate(-10 30 30)">
+    <path class="chalk" d="M8 22h38v38H8zM8 22l16-16h38l-16 16M62 6v38L46 60"/>
+  </g>
+  <text x="96" y="132" class="tag">physics</text>
+
+  <!-- games: the little guy from my platformer -->
+  <svg x="66" y="150" width="64" height="64" viewBox="0 64 32 32">
+    <image href="data:image/png;base64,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" width="128" height="128" style="image-rendering:pixelated"/>
+  </svg>
+  <text x="98" y="236" class="tag">games</text>
+
+  <!-- the goose -->
+  <g transform="translate(724 38)">
+    <path class="chalk" d="M22 40C16 30 17 20 21 13C24 6 34 5 36 12L46 15L35 18C30 19 27 24 29 30C31 34 36 34 42 33C55 31 64 36 75 30C72 38 70 40 68 42C62 54 44 55 33 51C27 49 24 45 22 40M28 12l1 1M42 40q10 7 20 0M40 54l-2 7l-6 1M52 54l2 7l6 0"/>
+  </g>
+  <text x="764" y="132" class="tag">honk</text>
+
+  <!-- paddling -->
+  <g transform="translate(728 150)">
+    <path class="chalk" d="M14 4l36 46M6 4l14-2M48 48q18 4 16 20q-18 0-22-14zM0 68q10-7 20 0t20 0"/>
+  </g>
+  <text x="764" y="236" class="tag">paddling</text>
+
 </svg>
