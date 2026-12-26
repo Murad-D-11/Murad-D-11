@@ -41,7 +41,7 @@ I build physics engines, games, web apps, Minecraft mods and more! Away from the
 ## `// github stats`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Murad-D-11&theme=tokyonight&hide_border=false&border=70a5fd&border_radius=12" width="495" alt="Contribution streak">
+  <img src="./stats.svg" width="860" alt="My contribution streak, chalked on a board">
 </p>
 
 <p align="center"><samp>return 0;</samp></p>
