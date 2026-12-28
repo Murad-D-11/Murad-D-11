@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" role="img" aria-label="626 contributions, current streak 8 days, longest 46 days">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" role="img" aria-label="673 contributions, current streak 9 days, longest 46 days">
   <style>
     text { font-family: 'Comic Sans MS', 'Chalkboard SE', cursive; fill: #f4f2e9; }
     .small { font-size: 18px; fill: #abb2bf; }
@@ -7,16 +7,16 @@
   </style>
   <rect x="4" y="4" width="852" height="302" rx="14" fill="#23362f" stroke="#a9784f" stroke-width="8"/>
   <text x="36" y="48" font-size="24" transform="rotate(-1 36 48)">days in a row, counted on the board:</text>
-  <path class="chalk" d="M46 68l2 42 M57 69l1 42 M68 68l0 42 M79 69l2 42 M38 100l50 -22 M108 68l2 42 M119 69l1 42 M130 68l0 42"/>
-  <text x="36" y="146" class="small">current streak: 8</text>
-  <text x="640" y="72" class="big" text-anchor="middle">626</text>
+  <path class="chalk" d="M46 68l2 42 M57 69l1 42 M68 68l0 42 M79 69l2 42 M38 100l50 -22 M108 68l2 42 M119 69l1 42 M130 68l0 42 M141 69l2 42"/>
+  <text x="36" y="146" class="small">current streak: 9</text>
+  <text x="640" y="72" class="big" text-anchor="middle">673</text>
   <text x="640" y="96" class="small" text-anchor="middle">contributions so far</text>
   <text x="640" y="142" class="big" text-anchor="middle">46</text>
   <text x="640" y="166" class="small" text-anchor="middle">longest streak, in days</text>
   <text x="36" y="188" class="small">the last 30 days</text>
-  <path class="chalk" style="stroke:#8ecbe0;stroke-width:9" d="M62 262v-12 M87 262v-2 M112 262v-8 M137 262v-7 M162 262v-3 M187 262v-3 M212 262v-2 M237 262v-2 M262 262v-2 M287 262v-2 M312 262v-2 M337 262v-2 M362 262v-2 M387 262v-2 M412 262v-2 M437 262v-2 M462 262v-2 M487 262v-2 M512 262v-2 M537 262v-2 M562 262v-2 M584 261h6 M612 262v-2 M637 262v-38 M662 262v-15 M687 262v-12 M712 262v-27 M737 262v-25 M762 262v-58 M787 262v-15"/>
+  <path class="chalk" style="stroke:#8ecbe0;stroke-width:9" d="M62 262v-2 M87 262v-8 M112 262v-6 M137 262v-3 M162 262v-3 M187 262v-2 M212 262v-2 M237 262v-2 M262 262v-2 M287 262v-2 M312 262v-2 M337 262v-2 M362 262v-2 M387 262v-2 M412 262v-2 M437 262v-2 M462 262v-2 M487 262v-2 M512 262v-2 M537 262v-2 M559 261h6 M587 262v-2 M612 262v-37 M637 262v-14 M662 262v-11 M687 262v-26 M712 262v-24 M737 262v-56 M762 262v-32 M787 262v-58"/>
   <path class="chalk" d="M46 268q200 -4 390 1t378 -2"/>
-  <text x="36" y="294" class="small" style="font-size:14px">redrawn daily · last on December 27, 2026</text>
+  <text x="36" y="294" class="small" style="font-size:14px">redrawn daily · last on December 28, 2026</text>
   <g transform="translate(757 140) scale(0.75)">
     <path class="chalk" d="M22 40C16 30 17 20 21 13C24 6 34 5 36 12L46 15L35 18C30 19 27 24 29 30C31 34 36 34 42 33C55 31 64 36 75 30C72 38 70 40 68 42C62 54 44 55 33 51C27 49 24 45 22 40M28 12l1 1M42 40q10 7 20 0M40 54l-2 7l-6 1M52 54l2 7l6 0"/>
   </g>
